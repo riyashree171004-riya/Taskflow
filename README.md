@@ -169,3 +169,7 @@ This choice keeps token usage minimal, since no example pairs are included in th
 | 3 | "Finish the report next Friday, it's urgent" | "Finish the report , it's" | high | "next friday" |
 | 4 | "tomorrow review tomorrow" | "review" | medium | "tomorrow" |
 | 5 | "Buy groceries whenever" | "Buy groceries" | low | null |
+
+## Acknowledgements
+
+This project was built as part of a full-stack learning exercise covering FastAPI, SQLAlchemy, vanilla JS, custom algorithms, and AI-assisted parsing.
